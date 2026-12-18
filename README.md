@@ -46,6 +46,8 @@ Netlify e Cloudflare Pages também funcionam: publica a pasta inteira e o `_head
 | Ilustração de posição | `/v1/svg/posicao/{modo}/{familia}-{modo}-{estado}-{layout}.svg` |
 | Ilustração de tema | `/v1/svg/tema/{cor}-{colecao}-{modo}-{estado}.svg` |
 | Wallpaper do tema | `/v1/svg/wallpaper/{cor}-{colecao}-{modo}-{dispositivo}.svg` |
+| Edições especiais | `/v1/especial.json` |
+| Experiência de Natal | `/v1/especial/natal/index.html` |
 | Lista de todas (672) | `/v1/index.json` |
 | Paletas e pares tema → posição | `/v1/catalog.json` |
 | Variáveis CSS | `/v1/temas.css` |
@@ -67,6 +69,9 @@ document.body.append(temas.img({ tipo: "tema", cor: "azul", colecao: "natureza",
 // wallpaper do mesmo tema
 document.body.append(temas.img({ tipo: "wallpaper", cor: "azul", colecao: "natureza", modo: "escuro", dispositivo: "pc" }));
 const { pc, telemovel } = temas.wallpapers({ cor: "azul", colecao: "natureza", modo: "escuro" });   // só os URLs
+
+// Experiência animada da edição especial
+document.querySelector("#natal").src = temas.especial("natal"); // usar num <iframe>
 ```
 ```csharp
 var svg = await new HttpClient().GetStringAsync("https://O-TEU-UTILIZADOR.github.io/O-TEU-REPO/v1/index.json");

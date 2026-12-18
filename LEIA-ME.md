@@ -18,6 +18,8 @@ O ficheiro `_headers` ativa CORS e cache em Netlify e Cloudflare Pages. Depois d
 |---|---|
 | Ilustração de posição | `/v1/svg/posicao/{modo}/{familia}-{modo}-{estado}-{layout}.svg` |
 | Ilustração de tema | `/v1/svg/tema/{cor}-{colecao}-{modo}-{estado}.svg` |
+| Edições especiais | `/v1/especial.json` |
+| Experiência de Natal | `/v1/especial/natal/index.html` |
 | Lista de todas (431) | `/v1/index.json` |
 | Paletas e pares tema → posição | `/v1/catalog.json` |
 | Variáveis CSS | `/v1/temas.css` |
@@ -32,6 +34,9 @@ Exemplos:
 ```js
 const temas = new Temas();                    // <script src="https://O-TEU-SITE/sdk.js">
 document.body.append(temas.img({ tipo: "tema", cor: "azul", colecao: "natureza", modo: "escuro", estado: "selecionado" }));
+
+// Experiência animada da edição especial
+document.querySelector("#natal").src = temas.especial("natal"); // usar num <iframe>
 ```
 ```csharp
 var svg = await new HttpClient().GetStringAsync("https://O-TEU-SITE/v1/index.json");

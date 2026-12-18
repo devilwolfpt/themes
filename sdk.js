@@ -18,6 +18,7 @@
   var MODOS = ["claro", "escuro"];
   var COLECOES = ["simples", "natureza", "animais", "desenhos"];
   var DISPOSITIVOS = ["pc", "telemovel"];
+  var ESPECIAIS = ["natal"];
 
   function norm(s) {
     return String(s == null ? "" : s)
@@ -43,10 +44,15 @@
   }
   var P = Temas.prototype;
 
-  /** Constrói o URL absoluto de um SVG. */
+  /** Constrói o URL absoluto de um SVG ou de uma experiência especial. */
   P.url = function (p) {
     p = p || {};
     var tipo = norm(p.tipo || (p.familia || p.layout ? "posicao" : p.dispositivo ? "wallpaper" : "tema"));
+    if (tipo === "especial") {
+      var especial = norm(p.nome || p.edicao);
+      if (ESPECIAIS.indexOf(especial) < 0) throw new Error("Temas: edição especial inválida (\"" + especial + "\"). Valores: " + ESPECIAIS.join(", "));
+      return this.base + "especial/" + especial + "/index.html";
+    }
     var modo = pick(p.modo, MODOS, "modo", "claro");
     if (tipo === "wallpaper") {
       var wcor = norm(p.cor);
@@ -69,7 +75,7 @@
       var col = pick(p.colecao, COLECOES, "colecao", "simples");
       return this.base + "svg/tema/" + cor + "-" + col + "-" + modo + "-" + estado + ".svg";
     }
-    throw new Error("Temas: tipo inválido (posicao | tema | wallpaper)");
+    throw new Error("Temas: tipo inválido (posicao | tema | wallpaper | especial)");
   };
 
   P._json = function (nome) {
@@ -83,6 +89,10 @@
 
   /** catalog.json: paletas, pares tema→posição, títulos, padrões de URL. */
   P.catalogo = function () { return this._json("catalog.json"); };
+  /** especial.json: metadados das experiências interativas da edição especial. */
+  P.edicoesEspeciais = function () { return this._json("especial.json").then(function (d) { return d.edicoes_especiais; }); };
+  /** URL da experiência HTML especial, para abrir ou usar num iframe. */
+  P.especial = function (nome) { return this.url({ tipo: "especial", nome: nome }); };
   /** index.json (lista plana): devolve o array de itens. */
   P.indice = function () { return this._json("index.json").then(function (d) { return d.itens; }); };
 
@@ -129,6 +139,7 @@
 
   /** Texto do SVG (para guardar em cache local, inline, etc.). */
   P.svg = function (p) {
+    if (p && typeof p !== "string" && norm(p.tipo) === "especial") return Promise.reject(new Error("Temas.svg não suporta experiências HTML; usa temas.especial() num iframe"));
     if (!this._f) return Promise.reject(new Error("Temas: fetch não disponível"));
     return this._f(typeof p === "string" ? p : this.url(p)).then(function (r) {
       if (!r.ok) throw new Error("Temas: HTTP " + r.status);
@@ -139,6 +150,7 @@
   /** Cria um <img> pronto a usar (recomendado: os SVG têm ids internos e não devem ir inline). */
   P.img = function (p, atributos) {
     if (typeof document === "undefined") throw new Error("Temas.img só existe no browser");
+    if (p && typeof p !== "string" && norm(p.tipo) === "especial") throw new Error("Temas.img não suporta experiências HTML; usa temas.especial() num iframe");
     var el = document.createElement("img");
     el.src = this.url(p);
     el.alt = (atributos && atributos.alt) || "";

@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Midnight radial gradient" clip-path="url(#clip0_0_819)">
+<path id="Vector" d="M1920 0H0V1080H1920V0Z" fill="url(#paint0_radial_0_819)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_819" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 724.62) scale(1171.2 724.68)">
+<stop stop-color="#13315C"/>
+<stop offset="0.59" stop-color="#0B1C36"/>
+<stop offset="1" stop-color="#030812"/>
+</radialGradient>
+<clipPath id="clip0_0_819">
+<rect width="1920" height="1080" fill="white"/>
+</clipPath>
+</defs>
+</svg>

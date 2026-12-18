@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="17.0695" height="21.1507" viewBox="0 0 17.0695 21.1507" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="knot">
+<path id="Vector" d="M0.871783 2.16624C3.87478 -0.836757 12.133 -0.836757 15.8868 2.91699C18.8898 6.67074 15.136 12.6767 15.8868 17.932C12.8838 21.6857 4.62553 22.4365 0.121033 18.6827C1.62253 13.4275 -1.38047 6.67074 0.871783 2.16624Z" fill="url(#paint0_linear_0_272)"/>
+<path id="Vector_2" d="M0.871613 2.16625C3.87461 -0.836751 12.1329 -0.836751 15.8866 2.917C12.1329 2.16625 9.88061 3.66775 6.12686 3.66775C3.87461 3.66775 2.37311 2.917 0.871613 2.16625Z" fill="#D0DEFF"/>
+<path id="Vector_3" d="M0.120863 18.6827C4.62536 20.1842 12.1329 20.1842 15.8866 17.1812V17.932C12.8836 21.6857 4.62536 22.4365 0.120863 18.6827Z" fill="#828BA5"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_272" x1="-0.629717" y1="10.4245" x2="17.3883" y2="12.6767" gradientUnits="userSpaceOnUse">
+<stop stop-color="#747B93"/>
+<stop offset="0.21" stop-color="#AFBBDB"/>
+<stop offset="0.44" stop-color="#E8F7FF"/>
+<stop offset="0.65" stop-color="#CFDDFF"/>
+<stop offset="0.88" stop-color="#9AA4C2"/>
+<stop offset="1" stop-color="#747B93"/>
+</linearGradient>
+</defs>
+</svg>

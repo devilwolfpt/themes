@@ -1,0 +1,12 @@
+{
+  "versao": 1,
+  "edicoes_especiais": {
+    "natal": {
+      "nome": "Natal",
+      "titulo": "Edição especial · Natal",
+      "descricao": "Experiência natalícia animada, com cenas vetoriais e 3D.",
+      "formato": "html",
+      "caminho": "especial/natal/index.html"
+    }
+  }
+}

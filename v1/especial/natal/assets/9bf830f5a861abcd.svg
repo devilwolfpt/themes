@@ -1,0 +1,41 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="330" height="143.55" viewBox="0 0 330 143.55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Warm light and rising embers" clip-path="url(#clip0_0_494)">
+<path id="Vector" d="M165 151.8C234.257 151.8 290.4 123.728 290.4 89.1C290.4 54.4717 234.257 26.4 165 26.4C95.7435 26.4 39.6 54.4717 39.6 89.1C39.6 123.728 95.7435 151.8 165 151.8Z" fill="url(#paint0_radial_0_494)"/>
+<path id="Vector_2" d="M165 122.925C212.842 122.925 251.625 112.213 251.625 99C251.625 85.7866 212.842 75.075 165 75.075C117.158 75.075 78.375 85.7866 78.375 99C78.375 112.213 117.158 122.925 165 122.925Z" fill="url(#paint1_radial_0_494)"/>
+<path id="Vector_3" d="M72.6 9.9L135.3 98.175L182.325 103.95L142.725 2.563e-06L72.6 9.9Z" fill="url(#paint2_linear_0_494)"/>
+<path id="Vector_4" d="M206.25 3.3L173.25 101.475L210.375 103.125L262.35 19.8L206.25 3.3Z" fill="url(#paint3_linear_0_494)"/>
+<path id="Vector_5" opacity="0.85" d="M127.05 56.1C127.99 60.2085 129.847 62.6835 132.619 63.525C129.797 64.317 127.941 66.792 127.05 70.95C126.159 66.8415 124.303 64.3665 121.481 63.525C124.303 62.733 126.159 60.258 127.05 56.1Z" fill="#FFF0BA"/>
+<path id="Vector_6" opacity="0.83" d="M204.6 50.325C205.332 53.5205 206.775 55.4455 208.931 56.1C206.737 56.716 205.293 58.641 204.6 61.875C203.907 58.6795 202.463 56.7545 200.269 56.1C202.463 55.484 203.907 53.559 204.6 50.325Z" fill="#FFE4A2"/>
+<path id="Vector_7" opacity="0.72" d="M171.6 29.7C172.227 32.439 173.464 34.089 175.312 34.65C173.431 35.178 172.194 36.828 171.6 39.6C171.006 36.861 169.768 35.211 167.887 34.65C169.768 34.122 171.006 32.472 171.6 29.7Z" fill="#FFF0BF"/>
+<path id="Vector_8" d="M155.1 79.035C156.376 79.035 157.41 78.0008 157.41 76.725C157.41 75.4492 156.376 74.415 155.1 74.415C153.824 74.415 152.79 75.4492 152.79 76.725C152.79 78.0008 153.824 79.035 155.1 79.035Z" fill="#FFEDB7"/>
+<path id="Vector_9" d="M209.55 85.965C210.552 85.965 211.365 85.1524 211.365 84.15C211.365 83.1476 210.552 82.335 209.55 82.335C208.548 82.335 207.735 83.1476 207.735 84.15C207.735 85.1524 208.548 85.965 209.55 85.965Z" fill="#FFC983"/>
+<path id="Vector_10" d="M113.025 88.275C113.936 88.275 114.675 87.5363 114.675 86.625C114.675 85.7137 113.936 84.975 113.025 84.975C112.114 84.975 111.375 85.7137 111.375 86.625C111.375 87.5363 112.114 88.275 113.025 88.275Z" fill="#FFE8A3"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_494" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 89.1) scale(125.4 62.7)">
+<stop stop-color="#FFF6D0" stop-opacity="0.88"/>
+<stop offset="0.34" stop-color="#FFCE7B" stop-opacity="0.42"/>
+<stop offset="0.75" stop-color="#FFAD62" stop-opacity="0.14"/>
+<stop offset="1" stop-color="#FFAC62" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_494" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 99) scale(86.625 23.925)">
+<stop stop-color="#FFF6D0" stop-opacity="0.88"/>
+<stop offset="0.34" stop-color="#FFCE7B" stop-opacity="0.42"/>
+<stop offset="0.75" stop-color="#FFAD62" stop-opacity="0.14"/>
+<stop offset="1" stop-color="#FFAC62" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint2_linear_0_494" x1="72.6" y1="2.563e-06" x2="72.6" y2="103.95" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC884" stop-opacity="0"/>
+<stop offset="0.84" stop-color="#FFCC82" stop-opacity="0.24"/>
+<stop offset="1" stop-color="#FFF2BA" stop-opacity="0.65"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_494" x1="173.25" y1="3.3" x2="173.25" y2="103.125" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC884" stop-opacity="0"/>
+<stop offset="0.84" stop-color="#FFCC82" stop-opacity="0.24"/>
+<stop offset="1" stop-color="#FFF2BA" stop-opacity="0.65"/>
+</linearGradient>
+<clipPath id="clip0_0_494">
+<rect width="330" height="143.55" fill="white"/>
+</clipPath>
+</defs>
+</svg>

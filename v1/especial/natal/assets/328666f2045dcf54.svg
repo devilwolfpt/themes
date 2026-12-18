@@ -1,0 +1,41 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="405" height="176.175" viewBox="0 0 405 176.175" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Warm light and rising embers" clip-path="url(#clip0_0_92)">
+<path id="Vector" d="M202.5 186.3C287.497 186.3 356.4 151.848 356.4 109.35C356.4 66.8517 287.497 32.4 202.5 32.4C117.503 32.4 48.6 66.8517 48.6 109.35C48.6 151.848 117.503 186.3 202.5 186.3Z" fill="url(#paint0_radial_0_92)"/>
+<path id="Vector_2" d="M202.5 150.863C261.215 150.863 308.813 137.716 308.813 121.5C308.813 105.284 261.215 92.1375 202.5 92.1375C143.785 92.1375 96.1875 105.284 96.1875 121.5C96.1875 137.716 143.785 150.863 202.5 150.863Z" fill="url(#paint1_radial_0_92)"/>
+<path id="Vector_3" d="M89.1 12.15L166.05 120.488L223.762 127.575L175.162 -2.6226e-06L89.1 12.15Z" fill="url(#paint2_linear_0_92)"/>
+<path id="Vector_4" d="M253.125 4.05L212.625 124.538L258.188 126.563L321.975 24.3L253.125 4.05Z" fill="url(#paint3_linear_0_92)"/>
+<path id="Vector_5" opacity="0.85" d="M155.925 68.85C157.079 73.8922 159.357 76.9297 162.759 77.9625C159.297 78.9345 157.018 81.972 155.925 87.075C154.831 82.0327 152.553 78.9952 149.091 77.9625C152.553 76.9905 154.831 73.953 155.925 68.85Z" fill="#FFF0BA"/>
+<path id="Vector_6" opacity="0.83" d="M251.1 61.7625C251.998 65.6843 253.77 68.0468 256.416 68.85C253.722 69.606 251.951 71.9685 251.1 75.9375C250.25 72.0158 248.478 69.6533 245.784 68.85C248.478 68.094 250.25 65.7315 251.1 61.7625Z" fill="#FFE4A2"/>
+<path id="Vector_7" opacity="0.72" d="M210.6 36.45C211.369 39.8115 212.888 41.8365 215.156 42.525C212.848 43.173 211.329 45.198 210.6 48.6C209.871 45.2385 208.352 43.2135 206.044 42.525C208.352 41.877 209.871 39.852 210.6 36.45Z" fill="#FFF0BF"/>
+<path id="Vector_8" d="M190.35 96.9975C191.916 96.9975 193.185 95.7282 193.185 94.1625C193.185 92.5968 191.916 91.3275 190.35 91.3275C188.784 91.3275 187.515 92.5968 187.515 94.1625C187.515 95.7282 188.784 96.9975 190.35 96.9975Z" fill="#FFEDB7"/>
+<path id="Vector_9" d="M257.175 105.503C258.405 105.503 259.403 104.505 259.403 103.275C259.403 102.045 258.405 101.048 257.175 101.048C255.945 101.048 254.948 102.045 254.948 103.275C254.948 104.505 255.945 105.503 257.175 105.503Z" fill="#FFC983"/>
+<path id="Vector_10" d="M138.713 108.338C139.831 108.338 140.738 107.431 140.738 106.313C140.738 105.194 139.831 104.288 138.713 104.288C137.594 104.288 136.688 105.194 136.688 106.313C136.688 107.431 137.594 108.338 138.713 108.338Z" fill="#FFE8A3"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_92" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(202.5 109.35) scale(153.9 76.95)">
+<stop stop-color="#FFF6D0" stop-opacity="0.88"/>
+<stop offset="0.34" stop-color="#FFCE7B" stop-opacity="0.42"/>
+<stop offset="0.75" stop-color="#FFAD62" stop-opacity="0.14"/>
+<stop offset="1" stop-color="#FFAC62" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_92" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(202.5 121.5) scale(106.313 29.3625)">
+<stop stop-color="#FFF6D0" stop-opacity="0.88"/>
+<stop offset="0.34" stop-color="#FFCE7B" stop-opacity="0.42"/>
+<stop offset="0.75" stop-color="#FFAD62" stop-opacity="0.14"/>
+<stop offset="1" stop-color="#FFAC62" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint2_linear_0_92" x1="89.1" y1="-2.6226e-06" x2="89.1" y2="127.575" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC884" stop-opacity="0"/>
+<stop offset="0.84" stop-color="#FFCC82" stop-opacity="0.24"/>
+<stop offset="1" stop-color="#FFF2BA" stop-opacity="0.65"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_92" x1="212.625" y1="4.05" x2="212.625" y2="126.563" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC884" stop-opacity="0"/>
+<stop offset="0.84" stop-color="#FFCC82" stop-opacity="0.24"/>
+<stop offset="1" stop-color="#FFF2BA" stop-opacity="0.65"/>
+</linearGradient>
+<clipPath id="clip0_0_92">
+<rect width="405" height="176.175" fill="white"/>
+</clipPath>
+</defs>
+</svg>

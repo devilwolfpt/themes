@@ -118,6 +118,10 @@ td{color:var(--mut)}td code{color:var(--fg)}
 .tabs button{border:0;background:none;padding:5px 12px;border-radius:8px;color:var(--mut);font-weight:500}
 .tabs button[aria-pressed=true]{background:var(--soft);color:var(--fg)}
 .gen{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;margin-top:14px;padding:20px;border:1px solid var(--line);border-radius:14px}
+.special{max-width:1180px}
+.special-frame{aspect-ratio:16/9;min-height:320px;max-height:72vh;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#100d19}
+.special-frame iframe{display:block;width:100%;height:100%;min-height:320px;border:0}
+.special-actions{display:flex;align-items:center;gap:12px;margin-top:14px;color:var(--mut);font-size:13px}
 @media(max-width:760px){.gen{grid-template-columns:1fr}}
 .gen .f{display:grid;gap:12px;align-content:start}
 .gen select{width:100%;height:36px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
@@ -128,7 +132,7 @@ td{color:var(--mut)}td code{color:var(--fg)}
 
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);opacity:0;pointer-events:none;padding:9px 16px;border-radius:9px;background:var(--btn);color:var(--btnfg);font-weight:500;transition:.18s;z-index:30}
 #toast.on{opacity:1;transform:translate(-50%,0)}
-@media(max-width:720px){.top{padding:0 16px;gap:8px;flex-wrap:wrap;height:auto;padding-block:10px}.top .grow{flex:1}.brand{font-size:0;gap:0}nav a{padding:6px 8px}.tools .seg{flex-wrap:wrap}.tools{gap:12px}.grp{flex-wrap:wrap}.search{order:5;width:100%;flex:1 1 100%}main{padding:24px 16px 60px}.head h1{font-size:23px}}
+@media(max-width:720px){.top{padding:0 16px;gap:8px;flex-wrap:wrap;height:auto;padding-block:10px}.top .grow{flex:1}.brand{font-size:0;gap:0}.top nav{flex-wrap:wrap}nav a{padding:6px 8px}.tools .seg{flex-wrap:wrap}.tools{gap:12px}.grp{flex-wrap:wrap}.search{order:5;width:100%;flex:1 1 100%}main{padding:24px 16px 60px}.head h1{font-size:23px}}
 </style>
 </head>
 <body>
@@ -178,7 +182,7 @@ function toast(t) { const e = $("#toast"); e.textContent = t; e.classList.add("o
 function copy(t, m) { (navigator.clipboard?.writeText(t) ?? Promise.reject()).then(() => toast(m || "Copiado"), () => { const x = document.createElement("textarea"); x.value = t; document.body.append(x); x.select(); document.execCommand("copy"); x.remove(); toast(m || "Copiado"); }); }
 
 /* ---------- navegação ---------- */
-const VIEWS = [["posicao", "Posicionamento"], ["temas", "Temas"], ["wallpapers", "Wallpapers"], ["api", "API"]];
+const VIEWS = [["posicao", "Posicionamento"], ["temas", "Temas"], ["wallpapers", "Wallpapers"], ["especial", "Edição especial"], ["api", "API"]];
 const view = () => { const v = (location.hash.match(/^#\/(\w+)/) || [])[1]; return VIEWS.some(x => x[0] === v) ? v : "posicao"; };
 function nav() { $("#nav").innerHTML = VIEWS.map(([k, n]) => `<a href="#/${k}" ${view() === k ? "aria-current=page" : ""}>${n}</a>`).join(""); }
 
@@ -221,6 +225,15 @@ function galeria(tipo) {
   <div class="count" id="count" style="margin:-4px 0 16px"></div>
   <div class="grid" id="grid"></div>`;
   ferramentas(tipo); lista(tipo);
+}
+function edicaoEspecial() {
+  const url = T.url({ tipo: "especial", nome: "natal" });
+  $("#app").innerHTML = `
+  <div class="special">
+    <div class="head"><h1>Edição especial · Natal</h1><p>Uma experiência natalícia animada, criada por código, com cenas vetoriais e 3D.</p></div>
+    <div class="special-frame"><iframe src="${esc(url)}" title="Experiência animada de Natal" loading="eager" allow="fullscreen"></iframe></div>
+    <div class="special-actions"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Abrir em ecrã completo</a><span>Também disponível pela API como uma experiência HTML.</span></div>
+  </div>`;
 }
 function ferramentas(tipo) {
   const posicao = tipo === "posicao", wall = tipo === "wallpaper";
@@ -343,6 +356,8 @@ function docs() {
   <tr><td><code>svg/wallpaper/{cor}-{colecao}-{modo}-{dispositivo}.svg</code></td><td>Wallpaper do tema (${Object.entries(CAT.tamanhos.wallpaper).map(([k, v]) => `${DISP[k]} ${v.join("×")}`).join(" · ")}). O mesmo wallpaper serve o estado normal e o selecionado.</td></tr>
   <tr><td><code>index.json</code></td><td>Lista plana de todas as ${ITENS.length} ilustrações, pronta a filtrar.</td></tr>
   <tr><td><code>catalog.json</code></td><td>Paletas, pares tema → posicionamento, títulos e padrões de URL.</td></tr>
+  <tr><td><code>especial.json</code></td><td>Manifesto das experiências interativas da edição especial.</td></tr>
+  <tr><td><code>especial/{nome}/index.html</code></td><td>Experiência HTML autónoma. Atualmente: <code>natal</code>.</td></tr>
   <tr><td><code>temas.css</code></td><td>Variáveis CSS <code>--t-*</code> de cada posicionamento.</td></tr>
   <tr><td><code>${ROOT}sdk.js</code></td><td>Cliente JavaScript opcional, sem dependências.</td></tr></tbody></table>
 
@@ -353,6 +368,12 @@ function docs() {
   <li><b>layout</b>: ${Object.keys(CAT.layouts).map(k => `<code>${k}</code>`).join(" · ")}</li>
   <li><b>colecao</b>: ${Object.keys(COL()).map(k => `<code>${k}</code>`).join(" · ")}</li>
   <li><b>dispositivo</b> (só wallpapers): <code>pc</code> · <code>telemovel</code></li></ul>
+  <h2>Edição especial: Natal</h2>
+  <p>Esta edição é uma experiência HTML animada, não uma ilustração SVG; podes obtê-la pelo SDK e incorporá-la num <code>iframe</code>.</p>
+  <div class="block"><pre><code>const temas = new Temas();
+const natal = temas.especial("natal");
+document.querySelector("#natal").src = natal;</code></pre></div>
+  <p>O manifesto <code>especial.json</code> contém os metadados e o caminho público da experiência.</p>
   <span class="lbl" style="margin-top:14px">Cores de tema</span><div class="chips">${cs.map(k => `<span class="tag">${k}</span>`).join("")}</div>
   <span class="lbl" style="margin-top:14px">Famílias de posicionamento</span><div class="chips">${fs.map(k => `<span class="tag">${k}</span>`).join("")}</div>
 
@@ -371,8 +392,8 @@ function docs() {
 /* ---------- ciclo ---------- */
 function render() {
   nav(); const v = view();
-  $("#searchbox").style.display = v === "api" ? "none" : "";
-  if (v === "api") docs(); else galeria(tipoDe(v));
+  $("#searchbox").style.display = v === "api" || v === "especial" ? "none" : "";
+  if (v === "api") docs(); else if (v === "especial") edicaoEspecial(); else galeria(tipoDe(v));
   window.scrollTo(0, 0);
 }
 addEventListener("hashchange", () => { S.cores.clear(); render(); });
